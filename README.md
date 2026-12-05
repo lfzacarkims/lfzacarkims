@@ -19,4 +19,4 @@ Hoje trabalho como eletricista de distribuição na CPFL Paulista, onde lido dia
 
 - LinkedIn: [linkedin.com/in/zacarkim](https://linkedin.com/in/zacarkim)
 - E-mail: [lfzacarkim@gmail.com](mailto:lfzacarkim@gmail.com)
-- Bauru, SP
+- Lençóis Paulista, SP
