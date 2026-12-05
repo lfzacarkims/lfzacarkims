@@ -54,7 +54,6 @@
 ### 📈 Atividade no GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lfzacarkims&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" height="160" alt="Estatísticas do GitHub"/>
   <img src="https://streak-stats.demolab.com/?user=lfzacarkims&theme=tokyonight&hide_border=true&locale=pt_BR" height="160" alt="Sequência de contribuições"/>
 </div>
 
